@@ -25,7 +25,6 @@ Extend the basic keyboard support we started implementing in class
 - Use `Enter` & `=` for calculating the result
 - Use `Shift + *` for squaring numbers
 - Use `Shift + /` for square roots
-- Use `Shift + /` for square roots
 - Use `Shift + -` for negation `(+/-)`
 <br>
 <br>

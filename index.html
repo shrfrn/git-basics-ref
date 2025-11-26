@@ -19,32 +19,67 @@
                 <td onclick="onNumClick(this)">1</td>
                 <td onclick="onNumClick(this)">2</td>
                 <td onclick="onNumClick(this)">3</td>
-                <td onclick="onOperatorClick(this)">+</td>
+                <td 
+                    title="Add (or press +)" 
+                    class="operator"
+                    onclick="onOperatorClick(this)">+</td>
             </tr>
             <tr>
                 <td onclick="onNumClick(this)">4</td>
                 <td onclick="onNumClick(this)">5</td>
                 <td onclick="onNumClick(this)">6</td>
-                <td onclick="onOperatorClick(this)">-</td>
+                <td 
+                    title="Add (or press -)" 
+                    class="operator"
+                    onclick="onOperatorClick(this)">-</td>
             </tr>
-            <tr>
             <tr>
                 <td onclick="onNumClick(this)">7</td>
                 <td onclick="onNumClick(this)">8</td>
                 <td onclick="onNumClick(this)">9</td>
-                <td onclick="onOperatorClick(this)">x</td>
+                <td 
+                    title="Add (or press *)" 
+                    class="operator"
+                    onclick="onOperatorClick(this)">x</td>
             </tr>
             <tr>
                 <td onclick="onNegate()">&plusmn;</td>
                 <td onclick="onNumClick(this)">0</td>
                 <td onclick="onNumClick(this)">.</td>
-                <td onclick="onOperatorClick(this)">÷</td>
+                <td 
+                    title="Add (or press /)" 
+                    class="operator"
+                    onclick="onOperatorClick(this)">÷</td>
             </tr>
             <tr>
-                <td onclick="onClear()">c</td>
-                <td onclick="onPower(2)">x<sup>2</sup></td>
-                <td onclick="onPower(0.5)">&radic;</td>
-                <td onclick="onCalc()">=</td>
+                <td 
+                    title="Add (or press shift + *)" 
+                    class="operator"
+                    onclick="onPower(2)">x<sup>2</sup></td>
+                <td 
+                    title="Add (or press shift + /)" 
+                    class="operator"
+                    onclick="onPower(0.5)">&radic;</td>
+                <td 
+                    title="Add (or press !)" 
+                    class="operator"
+                    onclick="onFactorial()">!</td>
+                <td 
+                    title="Add (or press ^)" 
+                    class="operator"
+                    onclick="onOperatorClick(this)">^</td>
+            </tr>
+            <tr>
+                <td 
+                    title="Add (or press c)" 
+                    class="utility"
+                    colspan="2" 
+                    onclick="onClear()">c</td>
+                    <td 
+                    title="Add (or press = or Enter)" 
+                    class="utility"
+                    colspan="2" 
+                    onclick="onCalc()">=</td>
             </tr>
         </tbody>
     </table>
