@@ -1,27 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/calculator.css">
     <title>Calculator</title>
 </head>
-<body>
+
+<body onkeydown="onKey(event)">
     <h1>Simple Calculator</h1>
     <table>
         <tbody>
             <tr>
+                <td class="display" colspan="4"></td>
+            </tr>
+            <tr>
                 <td onclick="onNumClick(this)">1</td>
                 <td onclick="onNumClick(this)">2</td>
                 <td onclick="onNumClick(this)">3</td>
-                <td onclick="onNumClick(this)">4</td>
+                <td onclick="onOperatorClick(this)">+</td>
             </tr>
             <tr>
-                <td onclick="onOperatorClick(this)" colspan="2">+</td>
-                <td onclick="onCalc()" colspan="2">=</td>
+                <td onclick="onNumClick(this)">4</td>
+                <td onclick="onNumClick(this)">5</td>
+                <td onclick="onNumClick(this)">6</td>
+                <td onclick="onOperatorClick(this)">-</td>
+            </tr>
+            <tr>
+            <tr>
+                <td onclick="onNumClick(this)">7</td>
+                <td onclick="onNumClick(this)">8</td>
+                <td onclick="onNumClick(this)">9</td>
+                <td onclick="onOperatorClick(this)">x</td>
+            </tr>
+            <tr>
+                <td onclick="onNegate()">&plusmn;</td>
+                <td onclick="onNumClick(this)">0</td>
+                <td onclick="onNumClick(this)">.</td>
+                <td onclick="onOperatorClick(this)">÷</td>
+            </tr>
+            <tr>
+                <td onclick="onClear()">c</td>
+                <td onclick="onPower(2)">x<sup>2</sup></td>
+                <td onclick="onPower(0.5)">&radic;</td>
+                <td onclick="onCalc()">=</td>
             </tr>
         </tbody>
     </table>
     <script src="js/calculator.js"></script>
 </body>
+
 </html>
